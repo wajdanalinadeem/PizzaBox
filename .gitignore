@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+images/
+Pizza_Box_All_90_Menu_Images/
+data/
+*.db-wal
+*.db-shm

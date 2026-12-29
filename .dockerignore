@@ -1,0 +1,12 @@
+.git
+.gitignore
+__pycache__/
+*.pyc
+data/
+images/
+Pizza_Box_All_90_Menu_Images/
+*.db-wal
+*.db-shm
+context.md
+p1_p2_roadmap.txt
+README.md
